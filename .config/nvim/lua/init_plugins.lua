@@ -17,6 +17,7 @@ vim.pack.add({
   gh('shumphrey/fugitive-gitlab.vim'),
   gh('nvim-tree/nvim-tree.lua'),
   gh('dmtrKovalenko/fff.nvim'),
+  gh('dlyongemallo/diffview-plus.nvim'),
   -- completion
   gh('mattn/emmet-vim'),
   gh('dense-analysis/ale'),
